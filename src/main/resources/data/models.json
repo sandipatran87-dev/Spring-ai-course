@@ -1,0 +1,12 @@
+[
+  {
+    "company": "OpenAI",
+    "model": "GPT-4o",
+    "context_window_size": 128000
+  },
+  {
+    "company": "Anthropic",
+    "model": "Claude Sonnet 4",
+    "context_window_size": 200000
+  }
+]
